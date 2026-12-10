@@ -7,7 +7,7 @@ name = "pyyescrypt"
 version = "0.2.3"
 description = "Python bindings for yescrypt using a tiny Go shared library"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
 
